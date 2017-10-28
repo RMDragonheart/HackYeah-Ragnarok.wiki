@@ -1,0 +1,1 @@
+To jest stronka z opisem pomyslu dla systemu dla Policji - wyswietlanie danych o zdarzeniach.

@@ -1,0 +1,1 @@
+Tutaj opisujemy pomysly dotyczace systemu dla niepelnosprawnych.
